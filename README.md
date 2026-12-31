@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Kaushal%20Kaushik&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%2F%20ML%20Engineer%20in%20the%20Making&descAlignY=58&descSize=20" alt="Kaushal Kaushik banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Kaushal%20Kaushik&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20%2F%20ML%20Engineer%20in%20the%20Making&descAlignY=58&descSize=20" alt="Kaushal Kaushik banner" width="100%" />
 
 <a href="https://github.com/Kaushal7988">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=2EC4B6&center=true&vCenter=true&width=720&lines=Final-year+B.Tech+CSE+%28AI+%26+ML%29;Building+LLM+agents+%26+voice+AI;Python+%7C+FastAPI+%7C+Machine+Learning;Shipping+real+products%2C+not+just+demos" alt="Typing introduction" />
