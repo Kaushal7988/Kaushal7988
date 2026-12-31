@@ -71,16 +71,6 @@ An AI platform that generates fresh, Hinglish-friendly coding problems for daily
 
 ---
 
-## 📊 GitHub stats
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Kaushal7988&theme=tokyonight&hide_border=true" alt="Kaushal's contribution streak" height="165" />
-
-
-</div>
-
----
 
 ## 🤝 Let's connect
 
